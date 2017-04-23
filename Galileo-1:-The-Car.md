@@ -22,7 +22,7 @@ All the electronic diagrams in this project were made using [Fritzing](http://fr
 ## Hardware Assembly
 For the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ) assembly you must see this [great video](https://www.youtube.com/watch?v=bgYaTMZ-lqs), so we will concetrate in the motor cabling, please take 2 minutes and study the following image:
 
-![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Pathfinder_bb.png)
+![](https://github.com/mparra-mpz/Galileo/blob/master/doc/img/Galileo%201.png)
 
 In the image the most notorious details are:
 * The postive terminal in the back motors is connect to the negative terminal in the front motors.
