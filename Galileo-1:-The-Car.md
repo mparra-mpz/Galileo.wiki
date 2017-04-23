@@ -10,7 +10,7 @@ In this wiki I will design the hardware and develop the software to control Gali
 * [Arduino Uno R3](https://www.arduino.cc/en/Main/ArduinoBoardUno)
 * [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002))
 * [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ)
-* 9[V] battery (6LR61)
+* [9[V] battery (6LR61)](https://en.wikipedia.org/wiki/Nine-volt_battery)
 * [DC plug of 2.5[mm] soldered to a battery connector](http://www.learningaboutelectronics.com/images/9V-to-barrel-jack-adapter.png)
 
 ## Software Components
