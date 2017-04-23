@@ -30,22 +30,16 @@ In the image the most notorious details are:
 
 In the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ) the front motors are inverted to the back motors as we can see in the next image:
 
-![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/4x4-robot.jpg)
 
 Image from [BricoGeek](http://blog.bricogeek.com/noticias/tutoriales/tutorial-robot-4x4-con-arduino/).
 
 So, if we want that the back and front motors move in the same direction (foward or reverse) we must perform the arrenge previously described. Other important details are:
 
-* The M1 and M2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the rover movement direction, so we can connect to a normal pin in the arduino, in my project I connect the M1 to arduino pin 4 and the M2 to arduino pin 7.
-* The E1 and E2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the rover speed, so these pins always should be connect to a pulse width modulation (PWM) pin in the arduino, in my project I connect the E1 to arduino pin 5 and the E2 to arduino pin 6.
+* The M1 and M2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the car movement direction, so we can connect to a normal pin in the arduino, in my project I connect the M1 to arduino pin 4 and the M2 to arduino pin 7.
+* The E1 and E2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the car speed, so these pins always should be connect to a pulse width modulation (PWM) pin in the arduino, in my project I connect the E1 to arduino pin 5 and the E2 to arduino pin 6.
 
-Finally this is how my "rover" looks:
+Finally this is how the car looks:
 
-![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover1.jpg)
-
-![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover2.jpg)
-
-![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover3.jpg)
 
 ## Movement Control Library
 To control the rover movement I developed the library [Pirate4WD](https://github.com/mparra-mpz/Pathfinder/tree/master/arduino/Pirate4WD), the library have 2 examples, **Movements** to test the rover movements and **Speed** to test the rover speed, both tests will help to check if the rover cabling is correct. To include the library you have to write the following line.
