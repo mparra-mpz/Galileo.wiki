@@ -1,5 +1,5 @@
 * [Hardware Components](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#hardware-components)
-* Software Components
+* [Software Components](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#software-components)
 * Hardware Assembly
 * Movement Control Library
 * References
