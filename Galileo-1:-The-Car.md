@@ -28,7 +28,7 @@ In the image the most notorious details are:
 * The postive terminal in the back motors is connect to the negative terminal in the front motors.
 * The negative terminal in the back motors is connect to the positive terminal in the front motors.
 
-In the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ) the front motors are invert to the back motors as we can see in the next image:
+In the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ) the front motors are inverse to the back motors as we can see in the next image:
 
 
 Image from [BricoGeek](http://blog.bricogeek.com/noticias/tutoriales/tutorial-robot-4x4-con-arduino/).
