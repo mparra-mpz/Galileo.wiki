@@ -30,6 +30,7 @@ In the image the most notorious details are:
 
 In the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ) the front motors are inverse to the back motors as we can see in the next image:
 
+![](http://blog.bricogeek.com/img_cms/1691-arduino-4x4-robot-01.jpg)
 
 Image from [BricoGeek](http://blog.bricogeek.com/noticias/tutoriales/tutorial-robot-4x4-con-arduino/).
 
