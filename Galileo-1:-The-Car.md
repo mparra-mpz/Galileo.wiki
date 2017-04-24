@@ -37,13 +37,13 @@ Image from [BricoGeek](http://blog.bricogeek.com/noticias/tutoriales/tutorial-ro
 So, if we want that the back and front motors move in the same direction (foward or reverse) we must perform the arrenge previously described. Other important details are:
 
 * The M1 and M2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the car movement direction, so we can connect to a normal pin in the arduino, in my project I connect the M1 to arduino pin 4 and the M2 to arduino pin 7.
-* The E1 and E2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the car speed, so these pins always should be connect to a pulse width modulation (PWM) pin in the arduino, in my project I connect the E1 to arduino pin 5 and the E2 to arduino pin 6.
+* The E1 and E2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the car power, so these pins always should be connect to a pulse width modulation (PWM) pin in the arduino, in my project I connect the E1 to arduino pin 5 and the E2 to arduino pin 6.
 
 Finally this is how the car looks:
 
 
 ## DFRobot Pirate 4WD Library
-To control the car movement I developed the library [Pirate4WD](), the library have 2 examples, **Movements** to test the car movements and **Speed** to test the car speed, both tests will help to check if the car cabling is correct. To include the library you have to write the following line.
+To control the car movement I developed the library [Pirate4WD](), the library have 2 examples, **Movements** to test the car movements and **Power** to test the car power, both tests will help to check if the car cabling is correct. To include the library you have to write the following line.
 ```c
 #include <Pirate4WD.h>
 ```
@@ -51,9 +51,9 @@ The library constructor was difined: `Pirate4WD(int M1, int E1, int M2, int E2)`
 ```c
 Pirate4WD car = Pirate4WD(4,5,7,6);
 ```
-The following command helps to set the speed and the direction.
+The following command helps to set the power and the direction.
 ```c
-car.setSpeed(200);
+car.setPower(200);
 car.foward();
 car.reverse();
 car.left();
@@ -61,9 +61,9 @@ car.right();
 car.stop();
 ```
 
-To get the car speed and direction you can use the following commands.
+To get the car power and direction you can use the following commands.
 ```c
-car.getSpeed();
+car.getPower();
 car.getDirection();
 ```
 
