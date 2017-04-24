@@ -1,7 +1,7 @@
 * [Hardware Components](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#hardware-components)
 * [Software Components](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#software-components)
 * [Hardware Assembly](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#hardware-assembly)
-* Movement Control Library
+* Car Library
 * References
 
 In this wiki I will design the hardware and develop the software to control Galileo movements.
@@ -41,32 +41,32 @@ So, if we want that the back and front motors move in the same direction (foward
 Finally this is how the car looks:
 
 
-## Movement Control Library
-To control the rover movement I developed the library [Pirate4WD](https://github.com/mparra-mpz/Pathfinder/tree/master/arduino/Pirate4WD), the library have 2 examples, **Movements** to test the rover movements and **Speed** to test the rover speed, both tests will help to check if the rover cabling is correct. To include the library you have to write the following line.
+## Car Library
+To control the car movement I developed the library [Pirate4WD](), the library have 2 examples, **Movements** to test the car movements and **Speed** to test the car speed, both tests will help to check if the car cabling is correct. To include the library you have to write the following line.
 ```c
 #include <Pirate4WD.h>
 ```
-The library constructor was difined: `Pirate4WD(int M1, int E1, int M2, int E2)`.Note that pin 4 is M1, E1 is 5, M2 is 7 and E3 is 6, so to call the library you have to write:
+The library constructor was difined: `Pirate4WD(int M1, int E1, int M2, int E2)`. Note M1 is 4, E1 is 5, M2 is 7 and E3 is 6, so to call the library you have to write:
 ```c
-Pirate4WD rover = Pirate4WD(4,5,7,6);
+Pirate4WD car = Pirate4WD(4,5,7,6);
 ```
 The following command helps to set the speed and the direction.
 ```c
-rover.setSpeed(200);
-rover.foward();
-rover.reverse();
-rover.left();
-rover.right();
-rover.stop();
+car.setSpeed(200);
+car.foward();
+car.reverse();
+car.left();
+car.right();
+car.stop();
 ```
 
-To get the rover speed and direction you can use the following commands.
+To get the car speed and direction you can use the following commands.
 ```c
-rover.getSpeed();
-rover.getDirection();
+car.getSpeed();
+car.getDirection();
 ```
 
-In the following [video](https://youtu.be/HoN5aC3YJ3M) you can see how the rover moves (like a Jagger).
+In the following [video]() you can see how the car moves (like a Jagger).
 
 ## References
 * [RUG Community](http://www.rugcommunity.org/page/dfrobot-4wd-arduino-mobile)
