@@ -1,8 +1,8 @@
 * [Hardware Components](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#hardware-components)
 * [Software Components](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#software-components)
 * [Hardware Assembly](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#hardware-assembly)
-* Car Library
-* References
+* [Car Library](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#car-library)
+* [References](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#references)
 
 In this wiki I will design the hardware and develop the software to control Galileo movements.
 
