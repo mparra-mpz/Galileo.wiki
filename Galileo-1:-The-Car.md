@@ -1,7 +1,7 @@
 * [Hardware Components](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#hardware-components)
 * [Software Components](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#software-components)
 * [Hardware Assembly](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#hardware-assembly)
-* DFRobot Pirate 4WD Library
+* [DFRobot Pirate 4WD Library](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#dfrobot-pirate-4wd-library)
 * [References](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#references)
 
 In this wiki I will design the hardware and develop the software to control Galileo movements.
