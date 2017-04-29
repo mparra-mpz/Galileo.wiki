@@ -41,6 +41,9 @@ So, if we want that the back and front motors move in the same direction (foward
 
 Finally this is how the car looks:
 
+![](https://github.com/mparra-mpz/Galileo/blob/master/doc/img/Car-Side.png)
+
+![](https://github.com/mparra-mpz/Galileo/blob/master/doc/img/Car-Up.png)
 
 ## DFRobot Pirate 4WD Library
 To control the car movement I developed the library [Pirate4WD](), the library have 2 examples, **Movements** to test the car movements and **Power** to test the car power, both tests will help to check if the car cabling is correct. To include the library you have to write the following line.
