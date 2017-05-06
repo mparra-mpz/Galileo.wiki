@@ -4,7 +4,7 @@
 * [DFRobot Pirate 4WD Library](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#dfrobot-pirate-4wd-library)
 * [References](https://github.com/mparra-mpz/Galileo/wiki/Galileo-1:-The-Car#references)
 
-In this wiki I will design the hardware and develop the software to control Galileo movements.
+In this section I will design the hardware and develop the software to control Galileo movements.
 
 ## Hardware Components
 * [Arduino Uno R3](https://www.arduino.cc/en/Main/ArduinoBoardUno)
